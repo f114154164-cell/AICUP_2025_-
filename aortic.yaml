@@ -1,0 +1,7 @@
+path: /content/AorticValve
+train: images/train_aug
+val: images/train_aug
+test: images/test
+
+names:
+  0: AorticValve

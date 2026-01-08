@@ -1,0 +1,7 @@
+images/
+labels/
+runs/
+__pycache__/
+*.jpg
+*.png
+.DS_Store
